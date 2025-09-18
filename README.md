@@ -1,4 +1,4 @@
-# 🚀 Breaking the Gender Barrier: Women in Global STEM Education
+# 🚀👩‍🎓 Breaking the Gender Barrier: Women in Global STEM Education
 
 ## Overview
 A deep dive into female representation in STEM education worldwide using Kaggle data. This project combines data cleaning, exploration, visualization, predictive modeling, and storytelling.
